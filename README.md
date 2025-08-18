@@ -14,7 +14,8 @@
 - scatter_density_plot.png
 
 ## Description: 
-- TMDB: Folder that contain two datafiles, dataset
+- TMDB: Folder that contain two datafiles, dataset [ can't upload dataset here bcoz of size issue ]
 - Main.ipynb: this jupyter notebook has code to visualize the pattern.
 - corr.png: saved image of correlation matrix
 - scatter_density_plot.png: saved image of scatter_density pair plot
+
