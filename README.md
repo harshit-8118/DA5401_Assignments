@@ -1,6 +1,8 @@
 # DA5401: Assignment 2
 **Dimensionality Reduction, Visualization, and Classification Performance_**
 
+<hr></hr>
+
 ### Name: Harshit Shukla
 ### Roll No: DA25S003
 
@@ -25,6 +27,7 @@ This notebook completes **Assignment 2** using the Mushroom dataset (edible vs p
     * Comparision of classification performance before and after PCA transformation.
     * Key Insights on trade-off on Dimensionality Reduction vs Information Loss and feature decorrelation.
 
+<hr></hr>
 
 ### Folder Structure
 📂 Assignment-2-harshit-8118
