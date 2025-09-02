@@ -28,11 +28,11 @@ This notebook completes **Assignment 2** using the Mushroom dataset (edible vs p
 
 ### Folder Structure
 📂 Assignment-2-harshit-8118
-├── 📓 da25s003_mushrooms_A2.ipynb
-├── 📄 mushrooms.csv
-├── 🖼️ top_2_components.png         # First 2 PCs scatter plot
-├── 🖼️ top_5_components.png        # Pairplot of projected data on top 5 PCs
-├── 🖼️ explained_variance_scree_plot.png  # Scree plot (variance explained by PCs)
-├── 🖼️ scree_and_cumulative_variance_plots.png    # Scree plot (individual and cumulative explained variance )
-├── 🖼️ unique_categories_per_feature.png    #  category distribution count plot
-├── 🖼️ model_comparision_summary.csv    #  comparison summary file
+- 📄 mushrooms.csv
+- 📓 da25s003_mushrooms_A2.ipynb
+- 🖼️ model_comparision_summary.csv    #  comparison summary file
+- 🖼️ top_2_components.png         # First 2 PCs scatter plot
+- 🖼️ top_5_components.png        # Pairplot of projected data on top 5 PCs
+- 🖼️ unique_categories_per_feature.png    #  category distribution count plot
+- 🖼️ explained_variance_scree_plot.png  # Scree plot (variance explained by PCs)
+- 🖼️ scree_and_cumulative_variance_plots.png    # Scree plot (individual and cumulative explained variance )
