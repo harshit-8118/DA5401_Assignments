@@ -34,6 +34,7 @@ This notebook completes **Assignment 2** using the Mushroom dataset (edible vs p
 - 📄 mushrooms.csv
 - 📓 da25s003_mushrooms_A2.ipynb
 - 🖼️ model_comparision_summary.csv    #  comparison summary file
+📂 Plots
 - 🖼️ top_2_components.png         # First 2 PCs scatter plot
 - 🖼️ top_5_components.png        # Pairplot of projected data on top 5 PCs
 - 🖼️ unique_categories_per_feature.png    #  category distribution count plot
