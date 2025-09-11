@@ -37,6 +37,7 @@
 
 Folder Structure:
 ```.
+├── model_summary.csv        # CSV file summarizing model performance
 ├── A3_da25s003.ipynb          # Main Jupyter Notebook
 ├── Dataset                     # Folder containing the dataset
 │   └── creditcard.csv         # Credit Card Fraud Dataset
@@ -45,4 +46,5 @@ Folder Structure:
 │   ├── confusion_matrix_cbo.png
 │   ├── confusion_matrix_cbu.png
 │   ├── confusion_matrix_smote.png
+├── .gitignore                  # Git ignore file
 └── README.md                   # This README file
