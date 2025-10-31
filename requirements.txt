@@ -2,6 +2,5 @@ scikit-learn
 matplotlib
 numpy
 pandas
-scipy
 xgboost
 seaborn
