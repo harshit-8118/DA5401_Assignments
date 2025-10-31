@@ -99,14 +99,14 @@ The analysis is divided into four main parts, plus an optional “Brownie Points
   Experiment with a weak model such as `DummyClassifier(strategy='stratified')` to demonstrate **AUC < 0.5** behavior.
 
 ---
-
+```
 ## 📁 3. File Structure
 .
 ├── da25s003.ipynb      # The Jupyter Notebook with all code, visualizations, and analysis
 └── README.md               # This documentation file.
 └── Dataset/                   # Folder for datasets (if any)
 └── Plots/                    # Plots generated during analysis
-
+```
 ---
 
 ## 📦 4. Python Libraries Required
