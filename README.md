@@ -58,8 +58,10 @@ The analysis is structured into four key parts:
 * Discussed improvements in terms of **bias-variance trade-off** and **model diversity**.
 
 ## 2. Folder Structure
+```
 .
 ├── main.ipynb      # The Jupyter Notebook with code
 ├── requirements.txt     # required libraries to run main.ipynb
 ├── .gitignore      # ignored filed from remote push
 └── README.md       # This documentation file.
+```
